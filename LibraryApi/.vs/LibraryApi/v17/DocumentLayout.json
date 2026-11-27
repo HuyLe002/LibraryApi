@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C_Shap\\System_Library_GitHub\\LibraryApi\\LibraryApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DCA83BCE-A17A-467C-9E8A-6BA49891E4F0}|LibraryApi\\LibraryApi.csproj|d:\\c_shap\\system_library_github\\libraryapi\\libraryapi\\libraryapi\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCA83BCE-A17A-467C-9E8A-6BA49891E4F0}|LibraryApi\\LibraryApi.csproj|solutionrelative:libraryapi\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCA83BCE-A17A-467C-9E8A-6BA49891E4F0}|LibraryApi\\LibraryApi.csproj|d:\\c_shap\\system_library_github\\libraryapi\\libraryapi\\libraryapi\\dtos\\bookrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCA83BCE-A17A-467C-9E8A-6BA49891E4F0}|LibraryApi\\LibraryApi.csproj|solutionrelative:libraryapi\\dtos\\bookrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCA83BCE-A17A-467C-9E8A-6BA49891E4F0}|LibraryApi\\LibraryApi.csproj|d:\\c_shap\\system_library_github\\libraryapi\\libraryapi\\libraryapi\\migrations\\20261127050729_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCA83BCE-A17A-467C-9E8A-6BA49891E4F0}|LibraryApi\\LibraryApi.csproj|solutionrelative:libraryapi\\migrations\\20261127050729_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCA83BCE-A17A-467C-9E8A-6BA49891E4F0}|LibraryApi\\LibraryApi.csproj|d:\\c_shap\\system_library_github\\libraryapi\\libraryapi\\libraryapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCA83BCE-A17A-467C-9E8A-6BA49891E4F0}|LibraryApi\\LibraryApi.csproj|solutionrelative:libraryapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCA83BCE-A17A-467C-9E8A-6BA49891E4F0}|LibraryApi\\LibraryApi.csproj|d:\\c_shap\\system_library_github\\libraryapi\\libraryapi\\libraryapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DCA83BCE-A17A-467C-9E8A-6BA49891E4F0}|LibraryApi\\LibraryApi.csproj|solutionrelative:libraryapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCA83BCE-A17A-467C-9E8A-6BA49891E4F0}|LibraryApi\\LibraryApi.csproj|d:\\c_shap\\system_library_github\\libraryapi\\libraryapi\\libraryapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCA83BCE-A17A-467C-9E8A-6BA49891E4F0}|LibraryApi\\LibraryApi.csproj|solutionrelative:libraryapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCA83BCE-A17A-467C-9E8A-6BA49891E4F0}|LibraryApi\\LibraryApi.csproj|d:\\c_shap\\system_library_github\\libraryapi\\libraryapi\\libraryapi\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCA83BCE-A17A-467C-9E8A-6BA49891E4F0}|LibraryApi\\LibraryApi.csproj|solutionrelative:libraryapi\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "D:\\C_Shap\\System_Library_GitHub\\LibraryApi\\LibraryApi\\LibraryApi\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "LibraryApi\\Controllers\\BooksController.cs",
+              "ToolTip": "D:\\C_Shap\\System_Library_GitHub\\LibraryApi\\LibraryApi\\LibraryApi\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "LibraryApi\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAuwAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T05:21:32.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookRequest.cs",
+              "DocumentMoniker": "D:\\C_Shap\\System_Library_GitHub\\LibraryApi\\LibraryApi\\LibraryApi\\Dtos\\BookRequest.cs",
+              "RelativeDocumentMoniker": "LibraryApi\\Dtos\\BookRequest.cs",
+              "ToolTip": "D:\\C_Shap\\System_Library_GitHub\\LibraryApi\\LibraryApi\\LibraryApi\\Dtos\\BookRequest.cs",
+              "RelativeToolTip": "LibraryApi\\Dtos\\BookRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T05:19:50.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20261127050729_InitialCreate.cs",
+              "DocumentMoniker": "D:\\C_Shap\\System_Library_GitHub\\LibraryApi\\LibraryApi\\LibraryApi\\Migrations\\20261127050729_InitialCreate.cs",
+              "RelativeDocumentMoniker": "LibraryApi\\Migrations\\20261127050729_InitialCreate.cs",
+              "ToolTip": "D:\\C_Shap\\System_Library_GitHub\\LibraryApi\\LibraryApi\\LibraryApi\\Migrations\\20261127050729_InitialCreate.cs",
+              "RelativeToolTip": "LibraryApi\\Migrations\\20261127050729_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T05:07:31.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C_Shap\\System_Library_GitHub\\LibraryApi\\LibraryApi\\LibraryApi\\Program.cs",
+              "RelativeDocumentMoniker": "LibraryApi\\Program.cs",
+              "ToolTip": "D:\\C_Shap\\System_Library_GitHub\\LibraryApi\\LibraryApi\\LibraryApi\\Program.cs",
+              "RelativeToolTip": "LibraryApi\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T05:04:18.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\C_Shap\\System_Library_GitHub\\LibraryApi\\LibraryApi\\LibraryApi\\appsettings.json",
+              "RelativeDocumentMoniker": "LibraryApi\\appsettings.json",
+              "ToolTip": "D:\\C_Shap\\System_Library_GitHub\\LibraryApi\\LibraryApi\\LibraryApi\\appsettings.json",
+              "RelativeToolTip": "LibraryApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-27T05:03:58.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\C_Shap\\System_Library_GitHub\\LibraryApi\\LibraryApi\\LibraryApi\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "LibraryApi\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\C_Shap\\System_Library_GitHub\\LibraryApi\\LibraryApi\\LibraryApi\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "LibraryApi\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T05:03:27.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Book.cs",
+              "DocumentMoniker": "D:\\C_Shap\\System_Library_GitHub\\LibraryApi\\LibraryApi\\LibraryApi\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "LibraryApi\\Models\\Book.cs",
+              "ToolTip": "D:\\C_Shap\\System_Library_GitHub\\LibraryApi\\LibraryApi\\LibraryApi\\Models\\Book.cs",
+              "RelativeToolTip": "LibraryApi\\Models\\Book.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwAgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T04:54:20.733Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
