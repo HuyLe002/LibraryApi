@@ -163,3 +163,4 @@ D:\C_Shap\System_Library_GitHub\LibraryApi\LibraryApi\LibraryApi\obj\Debug\net8.
 D:\C_Shap\System_Library_GitHub\LibraryApi\LibraryApi\LibraryApi\obj\Debug\net8.0\LibraryApi.pdb
 D:\C_Shap\System_Library_GitHub\LibraryApi\LibraryApi\LibraryApi\obj\Debug\net8.0\LibraryApi.genruntimeconfig.cache
 D:\C_Shap\System_Library_GitHub\LibraryApi\LibraryApi\LibraryApi\obj\Debug\net8.0\ref\LibraryApi.dll
+D:\C_Shap\System_Library_GitHub\LibraryApi\LibraryApi\LibraryApi\obj\Debug\net8.0\LibraryApi.sourcelink.json

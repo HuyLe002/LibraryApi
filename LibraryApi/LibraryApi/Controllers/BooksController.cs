@@ -18,9 +18,36 @@ public class BooksController : ControllerBase
     }
 
     [HttpGet]
-    public async Task<ActionResult<List<Book>>> GetAll()
+    public async Task<ActionResult<PagedResult<Book>>> GetAll(
+        string? search, int page = 1, int pageSize = 10)
     {
-        return await _db.Books.ToListAsync();
+        if (page < 1) page = 1;
+        if (pageSize < 1) pageSize = 10;
+        if (pageSize > 50) pageSize = 50;
+
+        var query = _db.Books.AsQueryable();
+
+        if (!string.IsNullOrWhiteSpace(search))
+        {
+            query = query.Where(b => b.Title.Contains(search)
+                                  || b.Author.Contains(search));
+        }
+
+        var total = await query.CountAsync();
+
+        var items = await query
+            .OrderBy(b => b.Id)
+            .Skip((page - 1) * pageSize)
+            .Take(pageSize)
+            .ToListAsync();
+
+        return new PagedResult<Book>
+        {
+            Items = items,
+            Page = page,
+            PageSize = pageSize,
+            TotalCount = total
+        };
     }
 
     [HttpGet("{id}")]
