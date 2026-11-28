@@ -93,6 +93,10 @@ public class BooksController : ControllerBase
         var book = await _db.Books.FindAsync(id);
         if (book is null) return NotFound();
 
+        var hasLoanHistory = await _db.Loans.AnyAsync(l => l.BookId == id);
+        if (hasLoanHistory)
+            return Conflict("Không thể xóa sách đã có phiếu mượn.");
+
         _db.Books.Remove(book);
         await _db.SaveChangesAsync();
         return NoContent();
